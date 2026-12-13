@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday, Love</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hearts" aria-hidden="true"></div>
+
+<!-- Stage 1: greeting -->
+<section class="stage on" id="s1">
+  <h1 class="script"><span>Happy Birthday,</span><span>My Love</span></h1>
+  <p class="sub">I made something little just for you.</p>
+  <button id="start">Open your surprise</button>
+</section>
+
+<!-- Stage 2: cake -->
+<section class="stage" id="s2">
+  <p id="wish" class="script" style="font-size:30px">Here’s your cake…</p>
+  <div class="cake" id="cake">
+    <div class="plate"></div>
+    <div class="tier b"><div class="dots"><i style="left:30px;top:40px"></i><i style="left:90px;top:52px"></i><i style="left:150px;top:38px"></i><i style="left:200px;top:54px"></i></div></div>
+    <div class="tier m"><div class="dots"><i style="left:26px;top:40px"></i><i style="left:80px;top:48px"></i><i style="left:140px;top:38px"></i></div></div>
+    <div class="tier t"><div class="dots"><i style="left:22px;top:36px"></i><i style="left:62px;top:44px"></i><i style="left:92px;top:34px"></i></div></div>
+    <div class="candle" id="candle" role="button" tabindex="0" aria-label="Candle">
+      <div class="flame"></div><div class="smoke"></div>
+    </div>
+  </div>
+  <button id="blow">Blow out the candle</button>
+</section>
+
+<!-- Stage 3: card -->
+<section class="stage" id="s3">
+  <article class="card">
+    <h2 class="script" id="cardTitle"></h2>
+    <div id="cardBody"></div>
+    <div class="script sign" id="cardSign"></div>
+  </article>
+  <button class="again" id="again">Watch again</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
